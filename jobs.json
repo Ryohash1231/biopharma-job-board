@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T19:50:58.887545+00:00",
+  "scraped_at": "2026-12-23T19:30:11.382559+00:00",
   "jobs": [
     {
       "company": "4D Molecular Therapeutics",
@@ -63,13 +63,6 @@
       "location": "Emeryville, California",
       "url": "https://4dmoleculartherapeutics.com/careers/?gh_jid=4749890005",
       "date_posted": "2026-12-01T16:22:04-05:00"
-    },
-    {
-      "company": "4D Molecular Therapeutics",
-      "title": "Sr. Clinical Supply Chain Manager",
-      "location": "Emeryville, California",
-      "url": "https://4dmoleculartherapeutics.com/careers/?gh_jid=4750603005",
-      "date_posted": "2026-11-19T13:47:47-05:00"
     },
     {
       "company": "Adicet Bio",
@@ -430,13 +423,6 @@
     },
     {
       "company": "Corcept Therapeutics",
-      "title": "Senior Director, Clinical Trial Patient Safety Lead",
-      "location": "Redwood City, California, United States",
-      "url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6220939004",
-      "date_posted": "2026-12-14T12:41:08-05:00"
-    },
-    {
-      "company": "Corcept Therapeutics",
       "title": "Senior Manager/Associate Director, Product Complaints and Investigations",
       "location": "Redwood City, California, United States",
       "url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6219661004",
@@ -482,13 +468,6 @@
       "title": "Senior Medical Director, Therapeutic Area Safety Physician - Endocrinology and Metabolic",
       "location": "Redwood City, California, United States",
       "url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6219755004",
-      "date_posted": "2026-12-14T12:41:08-05:00"
-    },
-    {
-      "company": "Corcept Therapeutics",
-      "title": "Senior Medical Director, Therapeutic Area Safety Physician - Oncology and Neurology",
-      "location": "Redwood City, California, United States",
-      "url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6219670004",
       "date_posted": "2026-12-14T12:41:08-05:00"
     },
     {
@@ -626,10 +605,24 @@
     },
     {
       "company": "Nurix Therapeutics",
+      "title": "Principal Scientist, Clinical Translational Research",
+      "location": "Brisbane, California",
+      "url": "https://job-boards.greenhouse.io/nurix/jobs/8998028002",
+      "date_posted": "2026-12-22T18:12:24-05:00"
+    },
+    {
+      "company": "Nurix Therapeutics",
       "title": "Research Associate III, Discovery Biology",
       "location": "Brisbane, California",
       "url": "https://job-boards.greenhouse.io/nurix/jobs/8981697002",
       "date_posted": "2026-12-10T18:21:03-05:00"
+    },
+    {
+      "company": "Nurix Therapeutics",
+      "title": "Scientist I, High-Throughput Synthesis ",
+      "location": "Brisbane, California",
+      "url": "https://job-boards.greenhouse.io/nurix/jobs/8996105002",
+      "date_posted": "2026-12-22T15:38:09-05:00"
     },
     {
       "company": "Nurix Therapeutics",
@@ -713,20 +706,6 @@
       "title": "Machine Learning Scientist, Reinforcement Learning",
       "location": "Emeryville, California, United States; Hybrid (2-3 days on-site)",
       "url": "https://job-boards.greenhouse.io/profluent/jobs/5238462008",
-      "date_posted": "2026-12-02T13:44:59-05:00"
-    },
-    {
-      "company": "Profluent",
-      "title": "Science Communications and Brand Lead",
-      "location": "Emeryville, California, United States; Hybrid (2-3 days on-site); Remote",
-      "url": "https://job-boards.greenhouse.io/profluent/jobs/5378164008",
-      "date_posted": "2026-12-09T11:54:48-05:00"
-    },
-    {
-      "company": "Profluent",
-      "title": "Scientist II, Molecular Function",
-      "location": "Emeryville, California, United States; On-site",
-      "url": "https://job-boards.greenhouse.io/profluent/jobs/5436281008",
       "date_posted": "2026-12-02T13:44:59-05:00"
     },
     {
@@ -894,6 +873,13 @@
       "company": "Revolution Medicines",
       "title": "Associate Director, CMC Regulatory",
       "location": "Remote (United States)",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8236660003",
+      "date_posted": "2026-12-21T12:27:48-05:00"
+    },
+    {
+      "company": "Revolution Medicines",
+      "title": "Associate Director, CMC Regulatory",
+      "location": "Remote (United States)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=7992070003",
       "date_posted": "2026-12-14T11:19:01-05:00"
     },
@@ -902,14 +888,7 @@
       "title": "Associate Director, CMC Regulatory",
       "location": "Remote (United States)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8240914003",
-      "date_posted": "2026-12-22T14:39:20-05:00"
-    },
-    {
-      "company": "Revolution Medicines",
-      "title": "Associate Director, CMC Regulatory",
-      "location": "Remote (United States)",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=8236660003",
-      "date_posted": "2026-12-21T12:27:48-05:00"
+      "date_posted": "2026-12-23T13:57:10-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -990,6 +969,13 @@
     },
     {
       "company": "Revolution Medicines",
+      "title": "Associate Director, Global GI Cancers Patient Advocacy",
+      "location": "Remote (United States)",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8241022003",
+      "date_posted": "2026-12-22T17:18:43-05:00"
+    },
+    {
+      "company": "Revolution Medicines",
       "title": "Associate Director, Global Revenue, Technical Accounting & Reporting",
       "location": "Remote (United States)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8003629003",
@@ -1007,7 +993,7 @@
       "title": "Associate Director, GxP Electronic Systems Quality Assurance",
       "location": "Redwood City, California, United States",
       "url": "https://www.revmed.com/careers-list/?gh_jid=7829682003",
-      "date_posted": "2026-12-14T11:19:01-05:00"
+      "date_posted": "2026-12-23T13:01:16-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1083,15 +1069,15 @@
       "company": "Revolution Medicines",
       "title": "Associate Principal Statistical Analyst",
       "location": "Redwood City, California, United States",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=8216729003",
-      "date_posted": "2026-12-14T16:01:11-05:00"
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8210891003",
+      "date_posted": "2026-12-14T11:19:01-05:00"
     },
     {
       "company": "Revolution Medicines",
       "title": "Associate Principal Statistical Analyst",
       "location": "Redwood City, California, United States",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=8210891003",
-      "date_posted": "2026-12-14T11:19:01-05:00"
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8216729003",
+      "date_posted": "2026-12-22T15:57:29-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1106,13 +1092,6 @@
       "location": "Redwood City, California, United States",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8005896003",
       "date_posted": "2026-12-14T11:19:01-05:00"
-    },
-    {
-      "company": "Revolution Medicines",
-      "title": "Director, Access Strategy & Marketing",
-      "location": "Remote (United States)",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=8045127003",
-      "date_posted": "2026-12-17T19:16:03-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1138,15 +1117,15 @@
     {
       "company": "Revolution Medicines",
       "title": "Director, CMC Regulatory",
-      "location": "Redwood City, California, United States",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=7993249003",
+      "location": "Remote (United States)",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8044957003",
       "date_posted": "2026-12-14T11:19:01-05:00"
     },
     {
       "company": "Revolution Medicines",
       "title": "Director, CMC Regulatory",
-      "location": "Remote (United States)",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=8044957003",
+      "location": "Redwood City, California, United States",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=7993249003",
       "date_posted": "2026-12-14T11:19:01-05:00"
     },
     {
@@ -1176,6 +1155,13 @@
       "location": "Redwood City, California, United States",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8239336003",
       "date_posted": "2026-12-18T19:28:21-05:00"
+    },
+    {
+      "company": "Revolution Medicines",
+      "title": "Director, Epidemiology",
+      "location": "Remote (United States)",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8241024003",
+      "date_posted": "2026-12-22T17:14:29-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1221,9 +1207,9 @@
     },
     {
       "company": "Revolution Medicines",
-      "title": "Director, Global Insights",
+      "title": "Director, Global Marketing",
       "location": "Remote (United States)",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=7826445003",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=7648511003",
       "date_posted": "2026-12-14T11:19:01-05:00"
     },
     {
@@ -1231,13 +1217,6 @@
       "title": "Director, Global Marketing",
       "location": "Remote (United States)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8197966003",
-      "date_posted": "2026-12-14T11:19:01-05:00"
-    },
-    {
-      "company": "Revolution Medicines",
-      "title": "Director, Global Marketing",
-      "location": "Remote (United States)",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=7648511003",
       "date_posted": "2026-12-14T11:19:01-05:00"
     },
     {
@@ -1333,13 +1312,6 @@
     },
     {
       "company": "Revolution Medicines",
-      "title": "Director, People Analytics",
-      "location": "Remote (United States)",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=8015868003",
-      "date_posted": "2026-12-14T11:19:01-05:00"
-    },
-    {
-      "company": "Revolution Medicines",
       "title": "Director, Planning and Performance",
       "location": "Remote (United States)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8208578003",
@@ -1357,7 +1329,7 @@
       "title": "Director, Regulatory Affairs, BeNeLux",
       "location": "Remote (Belgium)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8196815003",
-      "date_posted": "2026-12-21T08:56:49-05:00"
+      "date_posted": "2026-12-22T21:31:01-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1518,7 +1490,7 @@
       "title": "Executive Director, Transactions and Partnering",
       "location": "Redwood City, California, United States",
       "url": "https://www.revmed.com/careers-list/?gh_jid=7982674003",
-      "date_posted": "2026-12-20T16:11:10-05:00"
+      "date_posted": "2026-12-22T21:02:03-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1609,7 +1581,7 @@
       "title": "Manager, Operations, U.S. Government and Public Affairs",
       "location": "Remote (United States)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8239294003",
-      "date_posted": "2026-12-21T17:52:28-05:00"
+      "date_posted": "2026-12-22T21:02:40-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1634,10 +1606,17 @@
     },
     {
       "company": "Revolution Medicines",
+      "title": "Medical Science Liaison, Sweden",
+      "location": "Remote (Stockholm, Sweden)",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8240488003",
+      "date_posted": "2026-12-23T13:47:44-05:00"
+    },
+    {
+      "company": "Revolution Medicines",
       "title": "Payroll Manager",
       "location": "Redwood City, California, United States",
       "url": "https://www.revmed.com/careers-list/?gh_jid=7695380003",
-      "date_posted": "2026-12-14T11:19:01-05:00"
+      "date_posted": "2026-12-22T20:14:19-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1679,7 +1658,7 @@
       "title": "Scientist I, Biophysics, Mechanism of Action",
       "location": "Redwood City, California, United States",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8208777003",
-      "date_posted": "2026-12-14T11:19:01-05:00"
+      "date_posted": "2026-12-23T13:07:48-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1791,7 +1770,7 @@
       "title": "Senior Director, Commercialization Partnerships Operations",
       "location": "Remote (United States)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8209429003",
-      "date_posted": "2026-12-14T11:19:01-05:00"
+      "date_posted": "2026-12-23T14:01:13-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1917,7 +1896,7 @@
       "title": "Senior Director, Privacy, Americas",
       "location": "Remote (United States)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8003612003",
-      "date_posted": "2026-12-21T19:08:27-05:00"
+      "date_posted": "2026-12-22T21:02:16-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -1994,7 +1973,7 @@
       "title": "Senior Manager, Global Inventory and Cost Accounting",
       "location": "Redwood City, California, United States",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8217278003",
-      "date_posted": "2026-12-14T11:19:01-05:00"
+      "date_posted": "2026-12-22T21:02:35-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -2481,6 +2460,13 @@
     },
     {
       "company": "Revolution Medicines",
+      "title": "Senior Oncology Account Manager, Sweden",
+      "location": "Remote (Stockholm, Sweden)",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8240482003",
+      "date_posted": "2026-12-23T13:55:07-05:00"
+    },
+    {
+      "company": "Revolution Medicines",
       "title": "Senior Oncology Account Manager, Tampa",
       "location": "Remote (United States)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8017648003",
@@ -2532,14 +2518,14 @@
       "company": "Revolution Medicines",
       "title": "Senior Scientist II, Analytical Development & Quality Control",
       "location": "Redwood City, California, United States",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=8225886003",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8230298003",
       "date_posted": "2026-12-14T11:19:01-05:00"
     },
     {
       "company": "Revolution Medicines",
       "title": "Senior Scientist II, Analytical Development & Quality Control",
       "location": "Redwood City, California, United States",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=8230298003",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8225886003",
       "date_posted": "2026-12-14T11:19:01-05:00"
     },
     {
@@ -2576,13 +2562,6 @@
       "location": "Remote (United States)",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8217439003",
       "date_posted": "2026-12-14T11:19:01-05:00"
-    },
-    {
-      "company": "Revolution Medicines",
-      "title": "Staff Site Reliability Engineer",
-      "location": "Redwood City, California, United States",
-      "url": "https://www.revmed.com/careers-list/?gh_jid=8196876003",
-      "date_posted": "2026-12-15T12:19:58-05:00"
     },
     {
       "company": "Revolution Medicines",
@@ -2974,7 +2953,7 @@
       "title": "Customer Support Representative - AMER",
       "location": "USA - Remote",
       "url": "https://job-boards.greenhouse.io/twistbioscience/jobs/8470331",
-      "date_posted": "2026-12-21T12:58:46-05:00"
+      "date_posted": "2026-12-22T16:52:59-05:00"
     },
     {
       "company": "Twist Bioscience",
@@ -2992,10 +2971,10 @@
     },
     {
       "company": "Twist Bioscience",
-      "title": "Manager, Field Application Scientists - NGS",
-      "location": "USA - Remote",
-      "url": "https://job-boards.greenhouse.io/twistbioscience/jobs/8404540",
-      "date_posted": "2026-11-19T19:04:29-05:00"
+      "title": "Manufacturing Associate, NGS TE Production",
+      "location": "USA - South San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/twistbioscience/jobs/8301236",
+      "date_posted": "2026-10-29T14:25:08-04:00"
     },
     {
       "company": "Twist Bioscience",
@@ -3003,13 +2982,6 @@
       "location": "USA - South San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/twistbioscience/jobs/8382912",
       "date_posted": "2026-12-11T14:40:44-05:00"
-    },
-    {
-      "company": "Twist Bioscience",
-      "title": "Manufacturing Associate, NGS TE Production",
-      "location": "USA - South San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/twistbioscience/jobs/8301236",
-      "date_posted": "2026-10-29T14:25:08-04:00"
     },
     {
       "company": "Twist Bioscience",
@@ -3164,13 +3136,6 @@
       "location": "USA - Remote",
       "url": "https://job-boards.greenhouse.io/twistbioscience/jobs/8331985",
       "date_posted": "2026-10-30T14:01:22-04:00"
-    },
-    {
-      "company": "Twist Bioscience",
-      "title": "Technical Project Manager",
-      "location": "USA - South San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/twistbioscience/jobs/8202292",
-      "date_posted": "2026-09-29T01:03:59-04:00"
     },
     {
       "company": "Twist Bioscience",
